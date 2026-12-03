@@ -33,7 +33,7 @@
           "source": "travelpayouts",
           "transfers": 0
         },
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null,
         "last_alert_price": 737.0
       },
@@ -53,7 +53,7 @@
           "source": "travelpayouts",
           "transfers": 0
         },
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null,
         "last_alert_price": 973.0
       },
@@ -73,7 +73,7 @@
           "source": "travelpayouts",
           "transfers": 0
         },
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null,
         "last_alert_price": 798.0
       },
@@ -93,7 +93,7 @@
           "source": "travelpayouts",
           "transfers": 0
         },
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null,
         "last_alert_price": 649.0
       },
@@ -113,74 +113,74 @@
           "source": "travelpayouts",
           "transfers": 1
         },
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null,
         "last_alert_price": 1057.0
       },
       "2027-11": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2027-12": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-01": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-02": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-03": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-04": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-05": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-06": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-07": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-08": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-09": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-10": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-11": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-12": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       }
     },
     "MIA>PL": {
       "2027-06": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2027-07": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2027-08": {
@@ -199,7 +199,7 @@
           "source": "travelpayouts",
           "transfers": 1
         },
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null,
         "last_alert_price": 1486.0
       },
@@ -219,12 +219,12 @@
           "source": "travelpayouts",
           "transfers": 1
         },
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null,
         "last_alert_price": 1490.0
       },
       "2027-10": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2027-11": {
@@ -243,70 +243,70 @@
           "source": "travelpayouts",
           "transfers": 1
         },
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null,
         "last_alert_price": 1514.0
       },
       "2027-12": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-01": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-02": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-03": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-04": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-05": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-06": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-07": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-08": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-09": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-10": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-11": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-12": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       }
     },
     "PL>LAS": {
       "2027-06": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2027-07": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2027-08": {
@@ -325,14 +325,14 @@
           "source": "travelpayouts",
           "transfers": 1
         },
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": {
           "airline": "KL",
           "currency": "PLN",
           "departure_date": "2027-08-04",
           "destination": "LAS",
           "effective_price": 3119.0,
-          "found_at": "2026-12-03T08:01:14+00:00",
+          "found_at": "2026-12-03T19:01:14+00:00",
           "link": "https://www.aviasales.com/search/WAW0408LAS1?t=KL18173823001817404200000905WAWAMSLAS_43428411712c227bc902f583443ee922_62840&search_date=29112026&expected_price_uuid=01a22866-5ca4-8031-6fe5-c4d0621de924&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=y4790xlNf00BGzS408Jb3Q&expected_price_source=share&expected_price_currency=pln&expected_price=3119",
           "origin": "WAW",
           "price": 3119.0,
@@ -344,67 +344,67 @@
         "last_alert_price": 3113.0
       },
       "2027-09": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2027-10": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2027-11": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2027-12": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-01": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-02": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-03": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-04": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-05": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-06": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-07": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-08": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-09": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-10": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-11": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       },
       "2028-12": {
-        "checked_at": "2026-12-03T08:01:14+00:00",
+        "checked_at": "2026-12-03T19:01:14+00:00",
         "current": null
       }
     }
